@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Video Studio Portfolio | Future of Video</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b6cee",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glass {
+            background: rgba(16, 22, 34, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.07);
+            border-color: #2b6cee;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #fff 0%, #2b6cee 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 2px;
+            background: #2b6cee;
+            z-index: 100;
+            width: 0%;
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 200px;
+            gap: 1.5rem;
+        }
+        .item-tall { grid-row: span 2; }
+        .item-wide { grid-column: span 2; }
+        
+        @media (max-width: 768px) {
+            .item-wide { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display selection:bg-primary/30">
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass border-b border-white/5">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-white text-sm">play_arrow</span>
+</div>
+<span class="text-xl font-bold tracking-tight uppercase">Synth<span class="text-primary">Studio</span></span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#work">Work</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">Process</a>
+<a class="px-5 py-2.5 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary/90 transition-all" href="#contact">Get a Quote</a>
+</div>
+<button class="md:hidden text-white">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+<!-- Background Placeholder -->
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background-dark/50 to-background-dark z-10"></div>
+<img alt="Hero background" class="w-full h-full object-cover opacity-40 scale-105" data-alt="Abstract cinematic blue and black waves gradient background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf2FPt6PmalUaJ8d4I2DuMo3Z-wWO3z59Xpr_k2pnVTTPXgGhNKMABQRMer0QvbkGoF_x3GBMy-6bPNEgrF_-8SMZ_CQp5YKIWreN3XFw92L3xhE4PxBd4Twy9s2FPQd2pGaqJiruFnN_z-n0NkKth5ed_IVO5xZXbdj1nGYo9cFEQ2737NeOpozj5uihYpJXHXT4TRTvExVmXWZ9x2c53c1DY94xbs6umntZWOJ0VOnTVW9s4vgAzag8euQVhZ7Y13XtqgATO3qM"/>
+</div>
+<div class="relative z-20 max-w-5xl mx-auto px-6 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 mb-8">
+<span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-bold uppercase tracking-widest text-primary">Now Powered by Sora 2.0</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-bold mb-8 tracking-tighter leading-none text-gradient">
+                FUTURE OF VIDEO
+            </h1>
+<p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Elevating cinematic narratives through advanced AI generation and high-end visual effects. From prompt to production in cinematic 8K.
+            </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="group flex items-center gap-3 px-8 py-4 bg-primary text-white font-semibold rounded-xl hover:shadow-[0_0_20px_rgba(43,108,238,0.4)] transition-all" href="#work">
+                    View Showreel
+                    <span class="material-icons text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="px-8 py-4 glass text-white font-semibold rounded-xl hover:bg-white/10 transition-all" href="#contact">
+                    Start a Project
+                </a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+<span class="material-icons text-white">keyboard_arrow_down</span>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-32 px-6" id="work">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div>
+<h2 class="text-4xl font-bold mb-4 tracking-tight">Our Work</h2>
+<p class="text-slate-400 max-w-lg">Selected productions showcasing the intersection of artificial intelligence and human creativity.</p>
+</div>
+<div class="flex gap-4">
+<button class="px-4 py-2 border border-white/10 rounded hover:bg-white/5 transition-colors">All Projects</button>
+<button class="px-4 py-2 text-slate-400 hover:text-white transition-colors">AI Gen</button>
+<button class="px-4 py-2 text-slate-400 hover:text-white transition-colors">VFX</button>
+</div>
+</div>
+<div class="masonry-grid">
+<!-- Project 1 -->
+<div class="group relative overflow-hidden rounded-xl item-wide">
+<img alt="Cyberpunk Cityscape" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Futuristic neon city cinematic video still" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbOh1i9LutOAuGw4w50kIgBisLINJOxlye7Bkp_qfnQ5tZAp3catnE-s0F0iKlAopmASSTWAZJutgdQgtNq_4Oh1LcpQJEgHsqzaZPzdEiWUCcXWJ-06Nr_TNf69r6Q9RbgBYEHuFQkaMRjd95272R53LcmESsnqSkFu9JHalf5KkRrFioIsx7pwaJgsM9meE_4XxDLaKVWYvT4NB0U3DTeSDsPM78rOZf8ONHXWYvXbTorl07yPBK39WwCpnzlUq3dx61HnixJnM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-primary text-xs font-bold uppercase mb-2">AI Generation • 0:45</span>
+<h3 class="text-2xl font-bold">Neo-Tokyo 2099</h3>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative overflow-hidden rounded-xl item-tall">
+<img alt="Liquid Morph" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a liquid metal sculpture morphing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxOQJVuYNnYqQsj1MAD_syMUmG4Xuqc6Y5qvDM4O9MRRG6a_Qq_mJiwAjIa2ZeO09NCaBqWUOqCbVtv5sSjGS8UAuzD7YZ0OuTb8nTrcCC6HBeeY6dis0_MuySHbQCHO3p5Zj7IKtQaoyACUF9TD60pBJ3v-60Ah8t1V2m7f53xZZonS_8NV35bL3xvDdjZylCC_w3r4p-bU7PYeo10VdT-zK_nIfRoR6nv0NwH3_wZKsnDpg9p1yfaUdKjMoRorwIf2KCHshJVBU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-primary text-xs font-bold uppercase mb-2">Abstract VFX</span>
+<h3 class="text-2xl font-bold">Fluidity</h3>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group relative overflow-hidden rounded-xl">
+<img alt="Space Journey" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Astronaut floating in a colorful cosmic nebula" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGbNHrJvZg3e5UURf64nNs3LuQFFWqPwEeuBGCxF8MTUAc0ixsmsRNr8H7t9_Zi72VMtXl_VrctejH6qK7Uoz-cMyolbbQfxAZIPtWPkFQgFgXD3LERxIz30DhazRRDVUYOQqjE9IrbB6-CP7L6KVTzgaAnzhtwtgGVXmf2SHuoWSBSXSRG5YoeRZ4nQa7iFslvlfw2B-0UkFtNZWh-9olyFXuMHX1KPavI_EqtwoTUBPekj2Bk5jp-mMM12QBAXxvAknQrY-LcqM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-2">Narrative Short</span>
+<h3 class="text-xl font-bold">The Last Frontier</h3>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="group relative overflow-hidden rounded-xl">
+<img alt="Cyber Core" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Macro shot of digital neural network circuits glowing blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAftDE1kWNtrXKX_pWH7EwRKas0cX5oUAtWmyMb6kGqVfeHFX8sSRJj9qIkdHHoNNdcd1Q2xSk4PMR_rApnFoKNFBJuw7Xhi2lD0ZM5Nve9e6hkuSy0wbiQR0R_K-p6OHdQoep382pIrEY_-i4xdx1w4cI2K5yrtqanahtgZND_6HHtpOpREoGWXmvM1tzaD3vVDcUiXeiBR69cbKogRCgJbyZq9wXwtbizVJVQsU1n42wcRp22J4-bazIvaq6q_nH_HEW03ElnfY8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-6">
+<span class="text-primary text-xs font-bold uppercase mb-2">Commercial</span>
+<h3 class="text-xl font-bold">Neural Core</h3>
+</div>
+</div>
+<!-- Project 5 -->
+<div class="group relative overflow-hidden rounded-xl item-wide">
+<img alt="Monolith" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Cinematic wide shot of a futuristic desert landscape with massive monoliths" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoIP_v0cV_Z8azXj2kbA18HDQqNdiy_uqvPeG-ikXgJLGCj9k5iGN767OnF4JlAYePTW34HFy55CEK15RYVlbNyTW62viwps_a417xR_EFhlyZG0Pe0u18xe8XQCVv6wRtLlPm-SV9QV8FsiKddi3LBTteCC5NMXPyAlhfVwLWeoUZC-U3RHzOMSkbaoqM_9hSNqkUEnTv_xZYPTeg8ucyScgM-w1yaniyTNe2L517mUozfbxZxm1J0JwuJa6-nyPeAx13aFe3ZKg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-end p-8">
+<span class="text-primary text-xs font-bold uppercase mb-2">Concept Art</span>
+<h3 class="text-2xl font-bold">Origins of Silence</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-32 bg-slate-900/50" id="services">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-bold mb-4 tracking-tight">Our Capabilities</h2>
+<div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="glass-card p-10 rounded-xl">
+<div class="w-14 h-14 bg-primary/20 rounded-lg flex items-center justify-center mb-8">
+<span class="material-icons text-primary text-3xl">auto_awesome</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">AI Generation</h3>
+<p class="text-slate-400 mb-6 leading-relaxed">
+                        Custom LLM and diffusion model training tailored for high-end cinematic outputs. Transforming scripts into photo-realistic sequences.
+                    </p>
+<ul class="space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Latent Video Diffusion</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Custom Character Consistency</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> High-fidelity Upscaling</li>
+</ul>
+</div>
+<!-- Service 2 -->
+<div class="glass-card p-10 rounded-xl">
+<div class="w-14 h-14 bg-primary/20 rounded-lg flex items-center justify-center mb-8">
+<span class="material-icons text-primary text-3xl">flare</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">VFX &amp; Compositing</h3>
+<p class="text-slate-400 mb-6 leading-relaxed">
+                        Industry-standard visual effects combined with AI-enhanced rotoscoping and inpainting for seamless realism.
+                    </p>
+<ul class="space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Digital Matte Painting</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> 3D Scene Integration</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Particle Simulations</li>
+</ul>
+</div>
+<!-- Service 3 -->
+<div class="glass-card p-10 rounded-xl">
+<div class="w-14 h-14 bg-primary/20 rounded-lg flex items-center justify-center mb-8">
+<span class="material-icons text-primary text-3xl">motion_photos_on</span>
+</div>
+<h3 class="text-2xl font-bold mb-4">Motion Graphics</h3>
+<p class="text-slate-400 mb-6 leading-relaxed">
+                        Dynamic identity systems and UI animations that breathe life into abstract concepts and digital products.
+                    </p>
+<ul class="space-y-3 text-sm text-slate-300">
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Procedural Animation</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> FUI/HUD Design</li>
+<li class="flex items-center gap-2"><span class="material-icons text-xs text-primary">circle</span> Dynamic Typography</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats/Process Section -->
+<section class="py-32 px-6 overflow-hidden relative" id="about">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/10 blur-[120px] rounded-full -mr-48 -mt-48"></div>
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="text-4xl md:text-5xl font-bold mb-8 tracking-tight">Redefining the production pipeline.</h2>
+<p class="text-slate-400 text-lg mb-10 leading-relaxed">
+                        Traditional studios take months. We take weeks. By leveraging our proprietary AI engine integrated with traditional VFX mastery, we deliver cinematic quality at the speed of thought.
+                    </p>
+<div class="grid grid-cols-2 gap-10">
+<div>
+<div class="text-4xl font-bold text-primary mb-2">120+</div>
+<div class="text-sm uppercase tracking-widest text-slate-500 font-bold">Projects Delivered</div>
+</div>
+<div>
+<div class="text-4xl font-bold text-primary mb-2">4x</div>
+<div class="text-sm uppercase tracking-widest text-slate-500 font-bold">Faster Pipeline</div>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="aspect-video glass rounded-2xl overflow-hidden border border-white/10 group">
+<img alt="Our Process" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Modern studio workspace with multiple high-end monitors showing video editing software" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWrvEsVELwdOG4PacEVP31Pw3z8pxfqk32eHhQe_1eSIrjBOT8KA4wLaj7NjaJquLFyZqJYU9IEMPSnl-XP61aqOwvR6Uzz2LWAAipVa2x-FdLORRWZtvAA_0USMr6dhIpBnCgwxvU6YiJ6XZB_S4ztXmzq1UvpXH9I5nFAbrIzOdbCyDUnaamdo3K_frZUdSoypJugCFCBBZKXdOPoJgsBAzSfyqWu6d5ejKc6ziDSrRGX2hBFT-9Fa1NRMCkjrBRcPz-V7JRLj8"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 group-hover:scale-110 transition-transform">
+<span class="material-icons text-white text-4xl">play_circle_outline</span>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-6 -left-6 p-6 glass rounded-xl border border-white/10 hidden md:block">
+<p class="text-sm font-medium">"The future isn't just AI, it's AI-augmented talent."</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Footer -->
+<footer class="pt-32 pb-16 px-6 border-t border-white/5 bg-background-dark" id="contact">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-24">
+<h2 class="text-5xl md:text-7xl font-bold mb-10 tracking-tight">HAVE A VISION?</h2>
+<a class="text-2xl md:text-4xl text-primary font-medium hover:opacity-80 transition-opacity" href="mailto:hello@synthstudio.ai">hello@synthstudio.ai</a>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between gap-10 border-t border-white/5 pt-16">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 bg-primary rounded flex items-center justify-center">
+<span class="material-icons text-white text-[10px]">play_arrow</span>
+</div>
+<span class="text-lg font-bold tracking-tight uppercase">Synth<span class="text-primary">Studio</span></span>
+</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Instagram</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">Vimeo</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">LinkedIn</a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#">X (Twitter)</a>
+</div>
+<div class="text-slate-500 text-sm">
+                    © 2024 SynthStudio AI Production. All rights reserved.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>
